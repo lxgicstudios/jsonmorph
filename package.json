@@ -1,0 +1,34 @@
+{
+  "name": "@lxgicstudios/jsonmorph",
+  "version": "1.0.0",
+  "description": "Transform JSON like a pro. Query, reshape, flatten, diff, and convert JSON data. jq alternative for Node.",
+  "main": "src/index.js",
+  "bin": {
+    "jsonmorph": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "json",
+    "transform",
+    "jq",
+    "query",
+    "flatten",
+    "diff",
+    "cli"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/jsonmorph.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/jsonmorph#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/jsonmorph/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
